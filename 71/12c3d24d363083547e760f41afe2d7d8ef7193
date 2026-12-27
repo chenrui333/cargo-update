@@ -1,0 +1,16 @@
+Cargo.toml
+  h_9df9c32c3f321d 53,97
+src/ops/mod.rs
+  h_9df9c32c3f321d 644,2005
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7112c3d24d363083547e760f41afe2d7d8ef7193",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
